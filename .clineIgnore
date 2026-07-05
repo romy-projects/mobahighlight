@@ -1,0 +1,55 @@
+# Dependencies
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Database
+db/*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Raw & output media (large, regenerable, and not useful for Cline to read)
+data/raw_recordings/
+data/output_clips/
+data/archive/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.flv
+*.webm
+
+# Reference template images (binary, not useful for Cline to read as text)
+templates/*.png
+templates/*.jpg
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Tests (optional - include if you want Cline to see them)
+# tests/
+
+files.zip

@@ -1,0 +1,3 @@
+# This file ensures the templates directory is tracked in git
+# Add your custom template images here (e.g., kill-feed icons)
+# The OCR detector will work without templates, but you can add them as a fallback
